@@ -24,7 +24,11 @@ export function initEnrollmentForm(): void {
   };
 
   const readField = (name: string): string => {
-    const el = form.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement | null;
+    const el = form.elements.namedItem(name) as
+      | HTMLInputElement
+      | HTMLTextAreaElement
+      | HTMLSelectElement
+      | null;
     return el ? el.value.trim() : '';
   };
 
@@ -76,7 +80,10 @@ export function initEnrollmentForm(): void {
     try {
       const res = await fetch(action, {
         method: 'POST',
-        headers: { Accept: 'application/json' },
+        headers: {
+          Accept: 'application/json',
+          'Content-Type': 'application/x-www-form-urlencoded',
+        },
         body: new URLSearchParams({
           parentName: payload.parentName,
           parentPhone: payload.parentPhone,
@@ -88,7 +95,17 @@ export function initEnrollmentForm(): void {
         }).toString(),
       });
 
-      if (!res.ok) throw new Error(`Formspree returned ${res.status}`);
+      if (!res.ok) {
+        // Surface the actual Formspree error in the console for debugging
+        let errorBody = '';
+        try {
+          errorBody = await res.text();
+        } catch {
+          errorBody = '(no response body)';
+        }
+        console.error('Formspree rejected the submission:', res.status, errorBody);
+        throw new Error(`Formspree returned ${res.status}`);
+      }
 
       // Reset form
       form.reset();
