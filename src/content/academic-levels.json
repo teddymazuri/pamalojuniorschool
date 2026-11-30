@@ -1,5 +1,4 @@
-{
-  "items": [
+  [
     {
       "id": "early-years",
       "badge": "EARLY YEARS",
@@ -46,4 +45,3 @@
       "featured": false
     }
   ]
-}

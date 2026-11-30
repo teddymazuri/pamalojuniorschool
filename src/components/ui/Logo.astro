@@ -1,0 +1,25 @@
+---
+interface Props {
+  class?: string;
+  alt?: string;
+  priority?: boolean;
+}
+
+const {
+  class: className = 'w-12 h-14 sm:w-14 sm:h-16',
+  alt = 'Pamalo Junior School logo',
+  priority = false,
+} = Astro.props;
+---
+
+<div class={`${className} flex-shrink-0 transition-transform duration-300 group-hover:scale-105`}>
+  <img
+    src="/images/logo.png"
+    alt={alt}
+    width="1024"
+    height="1024"
+    loading={priority ? 'eager' : 'lazy'}
+    decoding="async"
+    class="w-full h-full object-contain drop-shadow-sm"
+  />
+</div>

@@ -2,8 +2,7 @@
 import SectionHeading from '../ui/SectionHeading.astro';
 import { getCollection } from 'astro:content';
 
-const [whyEntry] = await getCollection('whyChooseUs');
-const reasons = whyEntry.data.items;
+const reasons = await getCollection('whyChooseUs');
 ---
 
 <section id="why-us" class="py-16 sm:py-20 bg-white">
@@ -22,8 +21,8 @@ const reasons = whyEntry.data.items;
               <i class="fa-solid fa-check"></i>
             </div>
             <div>
-              <h3 class="font-bold text-pamalo-navy text-base sm:text-lg">{reason.title}</h3>
-              <p class="text-slate-600 text-sm mt-1">{reason.description}</p>
+              <h3 class="font-bold text-pamalo-navy text-base sm:text-lg">{reason.data.title}</h3>
+              <p class="text-slate-600 text-sm mt-1">{reason.data.description}</p>
             </div>
           </div>
         ))}

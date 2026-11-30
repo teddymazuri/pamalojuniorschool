@@ -1,15 +1,17 @@
-{
-  "id": "site",
-  "name": "Pamalo Junior School",
-  "motto": "Strive for Success",
-  "tagline": "Nurturing Today... Shaping Tomorrow",
-  "phone": "+254748172132",
-  "phoneDisplay": "+254-748-172132",
-  "email": "pamolojunioracademy@gmail.com",
-  "facebookUrl": "https://www.facebook.com/search/top?q=Pamalo%20Junior%20School",
-  "formspreeEndpoint": "https://formspree.io/f/moedojzz",
-  "seo": {
-    "title": "Pamalo Junior School | Nurturing Today... Shaping Tomorrow",
-    "description": "Pamalo Junior School - Strive for Success. Enrolling for the 2027 School Year: Play Group - PP2, Grade 1 - 6, Grade 7 - 9. CBC Curriculum aligned with national standards."
+[
+  {
+    "id": "site",
+    "name": "Pamalo Junior School",
+    "motto": "Strive for Success",
+    "tagline": "Nurturing Today... Shaping Tomorrow",
+    "phone": "+254748172132",
+    "phoneDisplay": "+254-748-172132",
+    "email": "pamolojunioracademy@gmail.com",
+    "facebookUrl": "https://www.facebook.com/search/top?q=Pamalo%20Junior%20School",
+    "formspreeEndpoint": "https://formspree.io/f/moedojzz",
+    "seo": {
+      "title": "Pamalo Junior School | Nurturing Today... Shaping Tomorrow",
+      "description": "Pamalo Junior School - Strive for Success. Enrolling for the 2027 School Year: Play Group - PP2, Grade 1 - 6, Grade 7 - 9. CBC Curriculum aligned with national standards."
+    }
   }
-}
+]

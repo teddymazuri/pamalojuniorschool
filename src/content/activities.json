@@ -1,5 +1,4 @@
-{
-  "items": [
+[
     { "id": "taekwondo", "icon": "fa-hand-fist", "title": "Taekwondo", "description": "Discipline, fitness & self-defense", "wide": false },
     { "id": "modern-dance", "icon": "fa-music", "title": "Modern Dance", "description": "Rhythm, expression & confidence", "wide": false },
     { "id": "chess", "icon": "fa-chess", "title": "Chess Club", "description": "Strategy, focus & critical thinking", "wide": false },
@@ -7,5 +6,4 @@
     { "id": "scouts", "icon": "fa-compass", "title": "Scouts", "description": "Leadership, service & teamwork", "wide": false },
     { "id": "debate", "icon": "fa-microphone-lines", "title": "Debate Club", "description": "Public speaking & persuasion", "wide": false },
     { "id": "archery", "icon": "fa-bullseye", "title": "Archery", "description": "Precision, patience & mental concentration", "wide": true }
-  ]
-}
+]

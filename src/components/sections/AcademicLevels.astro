@@ -3,8 +3,7 @@ import SectionHeading from '../ui/SectionHeading.astro';
 import GradeCard from '../ui/GradeCard.astro';
 import { getCollection } from 'astro:content';
 
-const [levelsEntry] = await getCollection('academicLevels');
-const levels = levelsEntry.data.items;
+const levels = await getCollection('academicLevels');
 ---
 
 <section id="academics" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200/60">
@@ -18,14 +17,14 @@ const levels = levelsEntry.data.items;
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
       {levels.map((level) => (
         <GradeCard
-          badge={level.badge}
-          title={level.title}
-          description={level.description}
-          bullets={level.bullets}
-          icon={level.icon}
-          ctaLabel={level.ctaLabel}
-          ctaValue={level.ctaValue}
-          featured={level.featured}
+          badge={level.data.badge}
+          title={level.data.title}
+          description={level.data.description}
+          bullets={level.data.bullets}
+          icon={level.data.icon}
+          ctaLabel={level.data.ctaLabel}
+          ctaValue={level.data.ctaValue}
+          featured={level.data.featured}
         />
       ))}
     </div>

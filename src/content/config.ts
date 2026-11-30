@@ -4,6 +4,7 @@ import { file } from 'astro/loaders';
 const site = defineCollection({
   loader: file('./src/content/site.json'),
   schema: z.object({
+    id: z.string(),
     name: z.string(),
     motto: z.string(),
     tagline: z.string(),
@@ -22,6 +23,7 @@ const site = defineCollection({
 const navigation = defineCollection({
   loader: file('./src/content/navigation.json'),
   schema: z.object({
+    id: z.string(),
     links: z.array(
       z.object({
         label: z.string(),
@@ -69,6 +71,7 @@ const whyChooseUs = defineCollection({
 const privacyNotice = defineCollection({
   loader: file('./src/content/privacy-notice.json'),
   schema: z.object({
+    id: z.string(),
     title: z.string(),
     lastUpdated: z.string(),
     sections: z.array(

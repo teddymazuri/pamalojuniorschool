@@ -1,11 +1,13 @@
-{
-  "id": "navigation",
-  "links": [
-    { "label": "Home", "href": "/#home" },
-    { "label": "Mission & Vision", "href": "/#about" },
-    { "label": "CBC Levels", "href": "/#academics" },
-    { "label": "Why Pamalo", "href": "/#why-us" },
-    { "label": "Co-Curriculum", "href": "/#activities" },
-    { "label": "Contact", "href": "/#contact" }
-  ]
-}
+[
+  {
+    "id": "navigation",
+    "links": [
+      { "label": "Home", "href": "/#home" },
+      { "label": "Mission & Vision", "href": "/#about" },
+      { "label": "CBC Levels", "href": "/#academics" },
+      { "label": "Why Pamalo", "href": "/#why-us" },
+      { "label": "Co-Curriculum", "href": "/#activities" },
+      { "label": "Contact", "href": "/#contact" }
+    ]
+  }
+]
