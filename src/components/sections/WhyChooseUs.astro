@@ -1,0 +1,33 @@
+---
+import SectionHeading from '../ui/SectionHeading.astro';
+import { getCollection } from 'astro:content';
+
+const [whyEntry] = await getCollection('whyChooseUs');
+const reasons = whyEntry.data.items;
+---
+
+<section id="why-us" class="py-16 sm:py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="lg:col-span-6 space-y-6 max-w-3xl">
+      <SectionHeading
+        eyebrow="The Pamalo Advantage"
+        title="Why Choose Pamalo Junior School?"
+        align="left"
+      />
+
+      <div class="space-y-4">
+        {reasons.map((reason) => (
+          <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100 hover:border-pamalo-yellow transition">
+            <div class="w-10 h-10 rounded-full bg-pamalo-yellow text-pamalo-navy flex items-center justify-center flex-shrink-0 font-bold shadow-sm">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-pamalo-navy text-base sm:text-lg">{reason.title}</h3>
+              <p class="text-slate-600 text-sm mt-1">{reason.description}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,114 @@
+---
+import Button from '../ui/Button.astro';
+import { getCollection } from 'astro:content';
+
+const [siteEntry] = await getCollection('site');
+const site = siteEntry.data;
+---
+
+<section
+  id="home"
+  class="relative overflow-hidden bg-gradient-to-br from-pamalo-navy via-pamalo-blue to-pamalo-sky text-white pt-10 pb-20 lg:py-20"
+>
+  <div class="absolute -top-24 -right-24 w-96 h-96 bg-pamalo-yellow/15 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute bottom-0 left-0 w-80 h-80 bg-sky-400/20 rounded-full blur-3xl pointer-events-none"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+      <!-- Left Column -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/25 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold text-pamalo-yellow">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>STRIVE FOR SUCCESS • KENYA CBC CURRICULUM</span>
+        </div>
+
+        <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-tight">
+          Nurturing Today... <br />
+          <span class="text-pamalo-yellow">Shaping Tomorrow</span>
+        </h1>
+
+        <p class="text-blue-100 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+          Give your child the best start at <strong class="text-white">{site.name}</strong>. We provide a
+          safe, inspiring, and CBC-aligned learning environment that empowers every learner to reach their
+          highest potential.
+        </p>
+
+        <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 inline-flex flex-wrap justify-center lg:justify-start items-center gap-3 sm:gap-5 text-sm sm:text-base font-bold">
+          <span class="flex items-center gap-2 text-pamalo-yellow">
+            <i class="fa-solid fa-shapes"></i> Play Group – PP2
+          </span>
+          <span class="text-white/40">|</span>
+          <span class="flex items-center gap-2 text-white">
+            <i class="fa-solid fa-book-open"></i> Grade 1 – 6
+          </span>
+          <span class="text-white/40">|</span>
+          <span class="flex items-center gap-2 text-pamalo-yellow">
+            <i class="fa-solid fa-microscope"></i> Grade 7 – 9
+          </span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+          <Button href="/#enroll" variant="primary" size="lg" class="w-full sm:w-auto">
+            <span>Enroll for 2027 School Year</span>
+            <i class="fa-solid fa-circle-check"></i>
+          </Button>
+          <Button href={`tel:${site.phone}`} variant="secondary" size="lg" class="w-full sm:w-auto">
+            <i class="fa-solid fa-phone text-pamalo-yellow"></i>
+            <span>{site.phoneDisplay}</span>
+          </Button>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="lg:col-span-5">
+        <div class="relative bg-white p-3 sm:p-4 rounded-3xl shadow-2xl border-4 border-pamalo-yellow/90">
+          <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-pamalo-red text-white font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider px-5 py-2 rounded-full shadow-lg whitespace-nowrap">
+            Enroll Now for 2027 Intake!
+          </div>
+
+          <div class="overflow-hidden rounded-2xl aspect-[4/3] bg-blue-100 relative">
+            <img
+              src="/images/hero-learners.jpg"
+              alt="Happy learners at Pamalo Junior School"
+              loading="eager"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-pamalo-navy/85 via-transparent to-transparent flex items-end p-5">
+              <div class="text-white">
+                <p class="font-display font-bold text-lg sm:text-xl text-pamalo-yellow">
+                  Enroll Today – Build a Brighter Future!
+                </p>
+                <p class="text-xs sm:text-sm text-blue-100">
+                  Modern classrooms, dedicated teachers & holistic growth.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 mt-3">
+            <div class="bg-blue-50 rounded-2xl p-3 flex items-center gap-3 border border-blue-100">
+              <div class="w-10 h-10 rounded-xl bg-pamalo-blue text-white flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-lightbulb"></i>
+              </div>
+              <div>
+                <p class="font-bold text-pamalo-navy text-xs sm:text-sm">Inspiring Learning</p>
+                <p class="text-[11px] text-slate-600">Interactive CBC lessons</p>
+              </div>
+            </div>
+            <div class="bg-amber-50 rounded-2xl p-3 flex items-center gap-3 border border-amber-100">
+              <div class="w-10 h-10 rounded-xl bg-pamalo-yellow text-pamalo-navy flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-rocket"></i>
+              </div>
+              <div>
+                <p class="font-bold text-pamalo-navy text-xs sm:text-sm">Exploring Possibilities</p>
+                <p class="text-[11px] text-slate-600">Hands-on creativity</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

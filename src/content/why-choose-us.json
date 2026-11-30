@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "cbc",
+      "title": "CBC Curriculum Aligned with National Standards",
+      "description": "Full adherence to Ministry of Education guidelines, fostering competence, creativity, and practical problem-solving."
+    },
+    {
+      "id": "teachers",
+      "title": "Experienced and Caring Teachers",
+      "description": "Qualified, passionate educators who know every learner by name and nurture individual strengths."
+    },
+    {
+      "id": "facilities",
+      "title": "Modern Learning Facilities",
+      "description": "Spacious, bright classrooms, learning resources, and a secure campus designed for focused study."
+    },
+    {
+      "id": "activities",
+      "title": "Vibrant Extracurricular Activities",
+      "description": "Diverse sports, arts, and leadership clubs that build confidence, teamwork, and discipline."
+    },
+    {
+      "id": "track-record",
+      "title": "Strong Academic Track Record",
+      "description": "Consistent excellence across assessments, preparing well-rounded scholars ready for the future."
+    }
+  ]
+}

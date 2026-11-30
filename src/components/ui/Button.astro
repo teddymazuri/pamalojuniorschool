@@ -1,0 +1,60 @@
+---
+interface Props {
+  href?: string;
+  variant?: 'primary' | 'secondary' | 'whatsapp' | 'outline';
+  size?: 'sm' | 'md' | 'lg';
+  type?: 'button' | 'submit';
+  class?: string;
+  external?: boolean;
+  id?: string;
+  onClick?: string;
+  disabled?: boolean;
+}
+
+const {
+  href,
+  variant = 'primary',
+  size = 'md',
+  type = 'button',
+  class: className = '',
+  external = false,
+  id,
+  onClick,
+  disabled = false,
+} = Astro.props;
+
+const base = 'inline-flex items-center justify-center gap-2 font-bold rounded-xl transition transform hover:-translate-y-0.5 shadow-md hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pamalo-yellow focus-visible:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed disabled:transform-none';
+
+const variants = {
+  primary: 'bg-pamalo-yellow hover:bg-pamalo-gold text-pamalo-navy',
+  secondary: 'bg-white/15 hover:bg-white/25 text-white border border-white/30',
+  whatsapp: 'bg-pamalo-green hover:bg-green-700 text-white',
+  outline: 'bg-white text-pamalo-navy border-2 border-pamalo-navy hover:bg-pamalo-navy hover:text-white',
+};
+
+const sizes = {
+  sm: 'text-xs px-4 py-2.5',
+  md: 'text-sm px-5 py-3',
+  lg: 'text-base px-8 py-4 rounded-2xl',
+};
+
+const classes = `${base} ${variants[variant]} ${sizes[size]} ${className}`;
+
+const extraProps = external ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+---
+
+{href ? (
+  <a href={href} class={classes} id={id} {...extraProps}>
+    <slot />
+  </a>
+) : (
+  <button
+    type={type}
+    class={classes}
+    id={id}
+    onclick={onClick}
+    disabled={disabled}
+  >
+    <slot />
+  </button>
+)}

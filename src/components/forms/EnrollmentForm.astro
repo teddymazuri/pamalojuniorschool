@@ -1,0 +1,148 @@
+---
+import { getCollection } from 'astro:content';
+
+const [siteEntry] = await getCollection('site');
+const site = siteEntry.data;
+---
+
+<form
+  id="enrollment-form"
+  action={site.formspreeEndpoint}
+  method="POST"
+  class="space-y-5"
+  novalidate
+>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+    <div>
+      <label for="parentName" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">
+        Parent / Guardian Name *
+      </label>
+      <input
+        type="text"
+        id="parentName"
+        name="parentName"
+        required
+        autocomplete="name"
+        placeholder="e.g. Jane Mwangi"
+        class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-pamalo-blue focus:ring-2 focus:ring-blue-100 outline-none text-sm transition"
+      />
+    </div>
+    <div>
+      <label for="parentPhone" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">
+        Phone Number *
+      </label>
+      <input
+        type="tel"
+        id="parentPhone"
+        name="parentPhone"
+        required
+        autocomplete="tel"
+        placeholder="e.g. 0712 345 678"
+        class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-pamalo-blue focus:ring-2 focus:ring-blue-100 outline-none text-sm transition"
+      />
+    </div>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+    <div>
+      <label for="studentName" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">
+        Learner's Full Name *
+      </label>
+      <input
+        type="text"
+        id="studentName"
+        name="studentName"
+        required
+        placeholder="e.g. Brian Mwangi"
+        class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-pamalo-blue focus:ring-2 focus:ring-blue-100 outline-none text-sm transition"
+      />
+    </div>
+    <div>
+      <label for="gradeLevel" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">
+        2027 Entry Level *
+      </label>
+      <select
+        id="gradeLevel"
+        name="gradeLevel"
+        required
+        class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-pamalo-blue focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white transition"
+      >
+        <option value="">-- Select Grade Level --</option>
+        <option value="Play Group - PP2">Play Group – PP2 (Early Years)</option>
+        <option value="Grade 1 - 6">Grade 1 – 6 (Primary School)</option>
+        <option value="Grade 7 - 9">Grade 7 – 9 (Junior Secondary)</option>
+      </select>
+    </div>
+  </div>
+
+  <div>
+    <label for="notes" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">
+      Additional Questions or Co-Curriculum Interests (Optional)
+    </label>
+    <textarea
+      id="notes"
+      name="notes"
+      rows="3"
+      placeholder="Tell us about your child's interests (e.g., Chess, Taekwondo, Scouts) or ask about transport/fees..."
+      class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-pamalo-blue focus:ring-2 focus:ring-blue-100 outline-none text-sm transition"></textarea>
+  </div>
+
+  <!-- Kenya DPA Consent -->
+  <fieldset class="bg-blue-50/60 border border-blue-100 rounded-2xl p-4 sm:p-5">
+    <legend class="px-2 text-xs font-extrabold uppercase tracking-wider text-pamalo-navy">
+      Data Protection Consent (Required)
+    </legend>
+    <label for="consent" class="flex items-start gap-3 cursor-pointer">
+      <input
+        type="checkbox"
+        id="consent"
+        name="consent"
+        required
+        class="mt-1 h-4 w-4 rounded border-slate-400 text-pamalo-blue focus:ring-pamalo-blue"
+      />
+      <span class="text-sm text-slate-700 leading-relaxed">
+        I consent to <strong>Pamalo Junior School</strong> collecting and processing the personal data in
+        this form for the sole purpose of responding to my 2027 enrollment inquiry. I understand that:
+        <span class="block mt-1.5">
+          • Data is processed via <strong>Formspree</strong> (third-party processor, servers outside
+          Kenya).<br />
+          • Data is retained for a maximum of <strong>3 months</strong> and then deleted.<br />
+          • I may withdraw consent at any time by emailing
+          <a href={`mailto:${site.email}`} class="text-pamalo-blue underline">{site.email}</a>.<br />
+          • I have read the
+          <a href="/privacy" class="text-pamalo-blue underline">Privacy Notice</a>.
+        </span>
+      </span>
+    </label>
+  </fieldset>
+
+  <!-- Honeypot for spam (invisible to users) -->
+  <input
+    type="text"
+    name="_gotcha"
+    tabindex="-1"
+    autocomplete="off"
+    aria-hidden="true"
+    class="hidden"
+  />
+
+  <div class="flex flex-col sm:flex-row gap-3 pt-2">
+    <button
+      type="submit"
+      class="flex-1 bg-pamalo-navy hover:bg-pamalo-blue text-white font-extrabold py-4 px-6 rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2 text-sm sm:text-base disabled:opacity-60 disabled:cursor-not-allowed"
+    >
+      <i class="fa-solid fa-paper-plane text-pamalo-yellow"></i>
+      <span>Submit 2027 Inquiry</span>
+    </button>
+    <button
+      type="button"
+      id="whatsapp-btn"
+      class="bg-pamalo-green hover:bg-green-700 text-white font-bold py-4 px-6 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-sm sm:text-base"
+    >
+      <i class="fa-brands fa-whatsapp text-xl"></i>
+      <span>Send via WhatsApp</span>
+    </button>
+  </div>
+
+  <p id="form-status" class="hidden text-sm mt-2" role="status" aria-live="polite"></p>
+</form>

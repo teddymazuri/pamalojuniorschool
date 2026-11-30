@@ -1,0 +1,76 @@
+pamalo-junior-school/
+├── astro.config.mjs
+├── tailwind.config.mjs
+├── tsconfig.json
+├── package.json
+├── .github/
+│   └── workflows/
+│       └── deploy-staging.yml        # GitHub Pages (staging)
+├── public/
+│   ├── favicon.svg
+│   ├── images/
+│   │   ├── hero-learners.jpg
+│   │   └── crest.svg
+│   └── fonts/                         # optional self-hosted fonts
+│
+├── src/
+│   ├── layouts/
+│   │   └── BaseLayout.astro           # <html>, <head>, global CSS import, SEO meta
+│   │
+│   ├── pages/
+│   │   ├── index.astro                # homepage — imports all sections
+│   │   ├── about.astro                # scaffolded, empty body
+│   │   ├── academics.astro            # scaffolded
+│   │   ├── activities.astro           # scaffolded
+│   │   ├── admissions.astro           # scaffolded
+│   │   ├── contact.astro              # scaffolded
+│   │   └── privacy.astro              # ⭐ Kenya DPA privacy notice page
+│   │
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── AnnouncementBar.astro
+│   │   │   ├── Header.astro
+│   │   │   ├── MobileMenu.astro
+│   │   │   └── Footer.astro
+│   │   │
+│   │   ├── sections/
+│   │   │   ├── Hero.astro
+│   │   │   ├── MissionVision.astro
+│   │   │   ├── AcademicLevels.astro
+│   │   │   ├── WhyChooseUs.astro
+│   │   │   ├── CoCurriculum.astro
+│   │   │   └── EnrollmentSection.astro
+│   │   │
+│   │   ├── ui/
+│   │   │   ├── Crest.astro
+│   │   │   ├── SectionHeading.astro
+│   │   │   ├── Button.astro
+│   │   │   ├── GradeCard.astro
+│   │   │   ├── ActivityCard.astro
+│   │   │   ├── ContactCard.astro
+│   │   │   ├── Toast.astro
+│   │   │   └── ConfirmationModal.astro
+│   │   │
+│   │   └── forms/
+│   │       └── EnrollmentForm.astro   # includes consent checkbox + privacy link
+│   │
+│   ├── content/                       # ⭐ Content Layer — CMS-ready
+│   │   ├── config.ts                  # defineCollection schemas (Zod)
+│   │   ├── site.json                  # school name, phone, email, socials, SEO defaults
+│   │   ├── navigation.json            # nav links (single source of truth)
+│   │   ├── academic-levels.json       # 3 grade cards + bullets
+│   │   ├── activities.json            # 7 co-curriculum items
+│   │   ├── why-choose-us.json         # 5 reasons
+│   │   └── privacy-notice.md          # Kenya DPA privacy policy content
+│   │
+│   ├── scripts/                       # vanilla TS modules
+│   │   ├── mobileMenu.ts
+│   │   ├── enrollmentForm.ts          # Formspree submission + consent validation
+│   │   ├── clipboard.ts
+│   │   ├── modal.ts
+│   │   └── main.ts                    # imports & wires all modules
+│   │
+│   └── styles/
+│       └── global.css                 # Tailwind directives + minimal custom utilities
+│
+└── README.md

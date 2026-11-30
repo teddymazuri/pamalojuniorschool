@@ -1,0 +1,35 @@
+<div
+  id="toast-modal"
+  class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-xs p-4"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modal-title"
+>
+  <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border-2 border-pamalo-yellow text-center">
+    <div class="w-16 h-16 rounded-full bg-green-100 text-pamalo-green flex items-center justify-center text-3xl mx-auto mb-4">
+      <i class="fa-solid fa-circle-check"></i>
+    </div>
+    <h3 id="modal-title" class="font-display font-extrabold text-xl text-pamalo-navy mb-2">
+      Application Received!
+    </h3>
+    <p id="modal-message" class="text-slate-600 text-sm leading-relaxed mb-6">
+      Thank you for choosing Pamalo Junior School. Our admissions team will reach out shortly.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-3">
+      <a
+        id="modal-email-link"
+        href="mailto:pamolojunioracademy@gmail.com"
+        class="flex-1 bg-pamalo-blue hover:bg-pamalo-navy text-white font-bold py-3 px-4 rounded-xl text-sm transition"
+      >
+        Open in Email App
+      </a>
+      <button
+        type="button"
+        id="modal-close-btn"
+        class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl text-sm transition"
+      >
+        Close
+      </button>
+    </div>
+  </div>
+</div>

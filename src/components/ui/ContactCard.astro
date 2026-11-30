@@ -1,0 +1,64 @@
+---
+interface Props {
+  icon: string;
+  iconBg: string;
+  label: string;
+  value: string;
+  href?: string;
+  copyValue?: string;
+  copyMessage?: string;
+  external?: boolean;
+  variant?: 'plain' | 'link';
+}
+
+const {
+  icon,
+  iconBg,
+  label,
+  value,
+  href,
+  copyValue,
+  copyMessage = 'Copied to clipboard!',
+  external = false,
+  variant = 'plain',
+} = Astro.props;
+
+const extraProps = external ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+const groupHover = variant === 'link' ? 'hover:border-pamalo-blue group' : '';
+const valueHover = variant === 'link' ? 'group-hover:text-pamalo-blue transition' : 'hover:text-pamalo-blue transition';
+---
+
+<div class={`bg-white p-5 rounded-2xl shadow-sm border border-slate-200/80 flex items-center justify-between gap-4 ${groupHover}`}>
+  <div class="flex items-center gap-4 min-w-0">
+    <div class={`w-12 h-12 rounded-2xl ${iconBg} flex items-center justify-center text-xl flex-shrink-0`}>
+      <i class={icon}></i>
+    </div>
+    <div class="truncate">
+      <p class="text-xs font-bold uppercase text-slate-400">{label}</p>
+      {href ? (
+        <a
+          href={href}
+          class={`font-bold text-sm sm:text-base text-pamalo-navy ${valueHover} truncate block`}
+          {...extraProps}
+        >
+          {value}
+          {external && <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>}
+        </a>
+      ) : (
+        <p class={`font-display font-extrabold text-lg text-pamalo-navy truncate`}>{value}</p>
+      )}
+    </div>
+  </div>
+  {copyValue && (
+    <button
+      type="button"
+      data-copy={copyValue}
+      data-copy-message={copyMessage}
+      class="copy-btn p-2.5 rounded-xl bg-slate-100 hover:bg-pamalo-yellow text-slate-600 hover:text-pamalo-navy transition text-xs font-semibold flex-shrink-0"
+      title={`Copy ${label}`}
+      aria-label={`Copy ${label}`}
+    >
+      <i class="fa-regular fa-copy"></i>
+    </button>
+  )}
+</div>

@@ -1,0 +1,28 @@
+---
+interface Props {
+  eyebrow: string;
+  title: string;
+  description?: string;
+  align?: 'center' | 'left';
+  theme?: 'light' | 'dark';
+}
+
+const { eyebrow, title, description, align = 'center', theme = 'light' } = Astro.props;
+
+const alignClass = align === 'center' ? 'text-center mx-auto' : 'text-left';
+const eyebrowColor = theme === 'dark' ? 'text-pamalo-yellow' : 'text-pamalo-blue';
+const titleColor = theme === 'dark' ? 'text-white' : 'text-pamalo-navy';
+const descColor = theme === 'dark' ? 'text-blue-100' : 'text-slate-600';
+---
+
+<div class={`max-w-3xl ${alignClass} mb-12`}>
+  <span class={`font-bold text-xs sm:text-sm uppercase tracking-widest ${eyebrowColor}`}>
+    {eyebrow}
+  </span>
+  <h2 class={`font-display font-extrabold text-2xl sm:text-4xl mt-2 ${titleColor}`}>
+    {title}
+  </h2>
+  {description && (
+    <p class={`mt-3 text-sm sm:text-base ${descColor}`}>{description}</p>
+  )}
+</div>

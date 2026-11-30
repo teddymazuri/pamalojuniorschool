@@ -1,0 +1,28 @@
+---
+import { getCollection } from 'astro:content';
+
+const [siteEntry] = await getCollection('site');
+const site = siteEntry.data;
+---
+
+<div class="bg-pamalo-navy text-white text-xs sm:text-sm py-2.5 px-4 border-b border-blue-800">
+  <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+    <div class="flex items-center gap-2 font-medium">
+      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-pamalo-yellow text-pamalo-navy motion-safe:animate-pulse">
+        2027 INTAKE OPEN
+      </span>
+      <span>Play Group – PP2 | Grade 1 – 6 | Grade 7 – 9</span>
+    </div>
+    <div class="flex flex-wrap items-center justify-center gap-4 text-blue-100">
+      <a href={`tel:${site.phone}`} class="hover:text-pamalo-yellow transition flex items-center gap-1.5">
+        <i class="fa-solid fa-phone text-pamalo-yellow"></i>
+        <span>{site.phoneDisplay}</span>
+      </a>
+      <span class="hidden md:inline text-blue-600">|</span>
+      <a href={`mailto:${site.email}`} class="hover:text-pamalo-yellow transition flex items-center gap-1.5">
+        <i class="fa-solid fa-envelope text-pamalo-yellow"></i>
+        <span>{site.email}</span>
+      </a>
+    </div>
+  </div>
+</div>

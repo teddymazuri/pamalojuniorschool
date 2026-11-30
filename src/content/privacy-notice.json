@@ -1,0 +1,90 @@
+{
+  "title": "Privacy Notice",
+  "lastUpdated": "2026-11-30",
+  "sections": [
+    {
+      "heading": "1. Who We Are (Data Controller)",
+      "paragraphs": [
+        "Pamalo Junior School ('we', 'us', 'our') is the data controller responsible for the personal data collected through this website. Our contact for data protection matters is: Pamalo Junior School Admissions Office, email pamolojunioracademy@gmail.com, telephone +254-748-172132.",
+        "We are committed to processing personal data in accordance with the Kenya Data Protection Act, 2019 (the 'Act') and the regulations issued by the Office of the Data Protection Commissioner (ODPC)."
+      ]
+    },
+    {
+      "heading": "2. What Personal Data We Collect",
+      "paragraphs": [
+        "When you submit the 2027 Enrollment Inquiry form, we collect: the parent/guardian's name, the parent/guardian's phone number, the learner's full name, the intended 2027 entry level, and any optional notes you provide (such as co-curriculum interests or questions).",
+        "We do not collect payment information, national ID numbers, or sensitive personal data through this form."
+      ]
+    },
+    {
+      "heading": "3. Why We Collect It (Purpose of Processing)",
+      "paragraphs": [
+        "We process the personal data submitted through the enrollment inquiry form solely for the purpose of responding to your inquiry about admission to Pamalo Junior School for the 2027 school year, including contacting you by phone, email, or WhatsApp to discuss enrollment, fees, transport, or a campus tour.",
+        "We do not use this data for marketing unrelated to admissions, and we do not sell or rent it to any third party."
+      ]
+    },
+    {
+      "heading": "4. Lawful Basis for Processing",
+      "paragraphs": [
+        "Our lawful basis for processing is your consent, which you provide by ticking the consent checkbox on the enrollment form before submission. You may withdraw your consent at any time by contacting us at pamolojunioracademy@gmail.com; withdrawal does not affect the lawfulness of processing carried out before withdrawal."
+      ]
+    },
+    {
+      "heading": "5. Third-Party Processors",
+      "paragraphs": [
+        "The enrollment form is submitted through Formspree, Inc. (formspree.io), which acts as a data processor on our behalf and transmits the form contents to our admissions email address. Formspree stores form submissions on servers located outside Kenya (in the United States) for a limited period as part of its service.",
+        "Our website is hosted on Cloudflare Pages (production) and GitHub Pages (staging). These providers process technical data (such as IP addresses) as part of standard web hosting.",
+        "We do not share your personal data with any other third party except where required by law."
+      ]
+    },
+    {
+      "heading": "6. Cross-Border Transfer",
+      "paragraphs": [
+        "Because Formspree processes submissions on servers outside Kenya, your data may be transferred outside Kenya. We rely on your explicit consent (given at the point of submission) and on Formspree's contractual data protection commitments to safeguard this transfer, consistent with section 48 of the Kenya Data Protection Act, 2019."
+      ]
+    },
+    {
+      "heading": "7. Data Retention",
+      "paragraphs": [
+        "We retain enrollment inquiry data for a maximum of three (3) months from the date of submission. After this period, the data is deleted from our admissions email inbox and from Formspree's submission records. If you enroll your child, separate student records will be retained under our school records policy, which will be provided to you at enrollment."
+      ]
+    },
+    {
+      "heading": "8. Your Rights as a Data Subject",
+      "paragraphs": [
+        "Under the Kenya Data Protection Act, 2019, you have the right to: (a) be informed of the use of your personal data; (b) access your personal data; (c) object to the processing of all or part of your personal data; (d) request correction of false or misleading data; (e) request deletion of false or misleading data; and (f) withdraw consent at any time.",
+        "To exercise any of these rights, contact us at pamolojunioracademy@gmail.com or +254-748-172132. We will respond within a reasonable time and in any event within the timelines set by the ODPC."
+      ]
+    },
+    {
+      "heading": "9. Right to Lodge a Complaint",
+      "paragraphs": [
+        "If you believe we have not handled your personal data lawfully, you have the right to lodge a complaint with the Office of the Data Protection Commissioner (ODPC) of Kenya. Contact details are available at https://www.odpc.go.ke."
+      ]
+    },
+    {
+      "heading": "10. Consequences of Withholding or Withdrawing Consent",
+      "paragraphs": [
+        "Submitting the enrollment inquiry form is entirely voluntary. If you do not provide consent, we will not be able to process your inquiry or contact you about 2027 enrollment. You may instead contact us directly by phone at +254-748-172132."
+      ]
+    },
+    {
+      "heading": "11. Cookies and Analytics",
+      "paragraphs": [
+        "This website does not set non-essential cookies and does not use third-party analytics trackers. Fonts and icons are loaded from Google Fonts and Cloudflare's CDN respectively; these providers may receive your IP address as part of serving those assets."
+      ]
+    },
+    {
+      "heading": "12. Changes to This Notice",
+      "paragraphs": [
+        "We may update this Privacy Notice from time to time. The 'last updated' date at the top of this page reflects the most recent revision. Material changes will be highlighted on this page."
+      ]
+    },
+    {
+      "heading": "13. Contact Us",
+      "paragraphs": [
+        "For any questions about this Privacy Notice or how we handle your personal data, contact: Pamalo Junior School Admissions Office, email pamolojunioracademy@gmail.com, telephone +254-748-172132."
+      ]
+    }
+  ]
+}

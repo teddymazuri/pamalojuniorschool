@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AnnouncementBar from '../components/layout/AnnouncementBar.astro';
+import Header from '../components/layout/Header.astro';
+import MobileMenu from '../components/layout/MobileMenu.astro';
+import Footer from '../components/layout/Footer.astro';
+import AcademicLevels from '../components/sections/AcademicLevels.astro';
+---
+
+<BaseLayout title="Academics | Pamalo Junior School" description="Explore our CBC-aligned academic pathways: Play Group – PP2, Grade 1 – 6, Grade 7 – 9.">
+  <AnnouncementBar />
+  <Header><MobileMenu /></Header>
+  <main>
+    <AcademicLevels />
+  </main>
+  <Footer />
+</BaseLayout>

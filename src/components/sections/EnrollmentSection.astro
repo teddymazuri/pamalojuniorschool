@@ -1,0 +1,76 @@
+---
+import ContactCard from '../ui/ContactCard.astro';
+import EnrollmentForm from '../forms/EnrollmentForm.astro';
+import { getCollection } from 'astro:content';
+
+const [siteEntry] = await getCollection('site');
+const site = siteEntry.data;
+---
+
+<section id="enroll" class="py-16 sm:py-24 bg-slate-100 border-t border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+      <!-- Contact Details -->
+      <div id="contact" class="lg:col-span-5 space-y-6">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-pamalo-yellow text-pamalo-navy font-extrabold text-xs uppercase tracking-wider mb-3">
+            Admissions Open
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-pamalo-navy">
+            Enroll Today – Build a Brighter Future!
+          </h2>
+          <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+            Have questions about school fees, transport, or booking a campus tour? Reach out directly to
+            our admissions office or submit the 2027 enrollment inquiry form.
+          </p>
+        </div>
+
+        <div class="space-y-4">
+          <ContactCard
+            icon="fa-solid fa-phone-volume"
+            iconBg="bg-pamalo-navy text-pamalo-yellow"
+            label="Call / WhatsApp Us"
+            value={site.phoneDisplay}
+            href={`tel:${site.phone}`}
+            copyValue={site.phoneDisplay}
+            copyMessage="Phone number copied!"
+          />
+
+          <ContactCard
+            icon="fa-solid fa-envelope"
+            iconBg="bg-pamalo-blue text-white"
+            label="Email Admissions"
+            value={site.email}
+            href={`mailto:${site.email}`}
+            copyValue={site.email}
+            copyMessage="Email address copied!"
+          />
+
+          <ContactCard
+            icon="fa-brands fa-facebook-f"
+            iconBg="bg-sky-600 text-white"
+            label="Follow Us on Facebook"
+            value="Pamalo Junior School"
+            href={site.facebookUrl}
+            external={true}
+            variant="link"
+          />
+        </div>
+      </div>
+
+      <!-- Enrollment Form -->
+      <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-slate-200/80">
+        <h3 class="font-display font-extrabold text-2xl text-pamalo-navy mb-2">
+          2027 Student Enrollment Application
+        </h3>
+        <p class="text-slate-500 text-sm mb-6">
+          Complete the form below to reserve a spot or request an admissions callback.
+        </p>
+
+        <EnrollmentForm />
+      </div>
+
+    </div>
+  </div>
+</section>

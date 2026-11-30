@@ -1,0 +1,33 @@
+---
+import ActivityCard from '../ui/ActivityCard.astro';
+import { getCollection } from 'astro:content';
+
+const [activitiesEntry] = await getCollection('activities');
+const activities = activitiesEntry.data.items;
+---
+
+<div id="activities" class="bg-gradient-to-br from-pamalo-navy to-pamalo-blue text-white rounded-3xl p-8 sm:p-10 shadow-xl">
+  <div class="flex items-center gap-3 text-pamalo-yellow mb-3">
+    <i class="fa-solid fa-star"></i>
+    <span class="font-extrabold text-xs sm:text-sm uppercase tracking-widest">Beyond The Classroom</span>
+    <i class="fa-solid fa-star"></i>
+  </div>
+  <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-3">
+    Co-Curriculum Activities
+  </h2>
+  <p class="text-blue-100 text-sm sm:text-base mb-8">
+    At Pamalo Junior School, we discover and nurture every child's unique talent through structured clubs
+    and sports:
+  </p>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+    {activities.map((activity) => (
+      <ActivityCard
+        icon={activity.icon}
+        title={activity.title}
+        description={activity.description}
+        wide={activity.wide}
+      />
+    ))}
+  </div>
+</div>

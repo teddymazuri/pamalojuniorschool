@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "early-years",
+      "badge": "EARLY YEARS",
+      "title": "Play Group – PP2",
+      "description": "A warm, joyful foundation focusing on play-based discovery, early literacy, numeracy, creative arts, and social confidence.",
+      "bullets": [
+        "Safe & stimulating play spaces",
+        "Caring early-childhood educators",
+        "Language & motor skill development"
+      ],
+      "icon": "fa-puzzle-piece",
+      "ctaLabel": "Apply for Early Years",
+      "ctaValue": "Play Group - PP2",
+      "featured": false
+    },
+    {
+      "id": "primary",
+      "badge": "PRIMARY SCHOOL",
+      "title": "Grade 1 – 6",
+      "description": "Building strong core competencies in Mathematics, English, Kiswahili, Science & Technology, Creative Arts, and Digital Literacy.",
+      "bullets": [
+        "Practical CBC project learning",
+        "Personalized learner mentorship",
+        "Strong national assessment track record"
+      ],
+      "icon": "fa-book-open-reader",
+      "ctaLabel": "Apply for Grade 1 – 6",
+      "ctaValue": "Grade 1 - 6",
+      "featured": true
+    },
+    {
+      "id": "junior-secondary",
+      "badge": "JUNIOR SECONDARY",
+      "title": "Grade 7 – 9",
+      "description": "Preparing junior school learners for senior pathways through STEM exploration, pre-technical studies, leadership, and critical thinking.",
+      "bullets": [
+        "Integrated Science & Computer labs",
+        "Career & pathway guidance",
+        "Leadership & life-skills clubs"
+      ],
+      "icon": "fa-flask-vial",
+      "ctaLabel": "Apply for Grade 7 – 9",
+      "ctaValue": "Grade 7 - 9",
+      "featured": false
+    }
+  ]
+}

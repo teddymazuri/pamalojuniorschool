@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AnnouncementBar from '../components/layout/AnnouncementBar.astro';
+import Header from '../components/layout/Header.astro';
+import MobileMenu from '../components/layout/MobileMenu.astro';
+import Footer from '../components/layout/Footer.astro';
+import CoCurriculum from '../components/sections/CoCurriculum.astro';
+---
+
+<BaseLayout title="Co-Curriculum | Pamalo Junior School" description="Discover the clubs and sports at Pamalo Junior School: Taekwondo, Modern Dance, Chess, Scouts, Debate, and more.">
+  <AnnouncementBar />
+  <Header><MobileMenu /></Header>
+  <main class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <CoCurriculum />
+    </div>
+  </main>
+  <Footer />
+</BaseLayout>

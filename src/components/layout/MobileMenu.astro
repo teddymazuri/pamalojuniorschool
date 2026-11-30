@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+
+const [navEntry] = await getCollection('navigation');
+const nav = navEntry.data.links;
+---
+
+<div
+  id="mobile-menu"
+  class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-xl"
+>
+  {nav.map((link) => (
+    <a
+      href={link.href}
+      class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-pamalo-navy"
+    >
+      {link.label}
+    </a>
+  ))}
+  <a
+    href="/#contact"
+    class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-pamalo-navy"
+  >
+    Contact Us
+  </a>
+</div>
