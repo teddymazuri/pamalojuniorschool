@@ -10,11 +10,14 @@ const {
   alt = 'Pamalo Junior School logo',
   priority = false,
 } = Astro.props;
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const logoSrc = `${base}/images/logo.png`;
 ---
 
 <div class={`${className} flex-shrink-0 transition-transform duration-300 group-hover:scale-105`}>
   <img
-    src="/images/logo.png"
+    src={logoSrc}
     alt={alt}
     width="1024"
     height="1024"
